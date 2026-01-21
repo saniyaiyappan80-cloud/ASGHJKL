@@ -1,0 +1,1445 @@
+<!DOCTYPE html>
+<html class="light" dir="rtl" lang="ar">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>دكتورة نورة - خدمات الدعم الأكاديمي المتميز</title>
+    <meta name="description"
+        content="نقدم خدمات الدعم الأكاديمي المتكامل للطلاب السعوديين - إعداد بحوث، مشاريع تخرج، تنسيق رسائل علمية بجودة عالية" />
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://dr-noura.com/"> <!-- Placeholder/Relative -->
+    <meta property="og:title" content="دكتورة نورة - خدمات الدعم الأكاديمي المتميز">
+    <meta property="og:description"
+        content="نقدم خدمات الدعم الأكاديمي المتكامل للطلاب السعوديين - إعداد بحوث، مشاريع تخرج، تنسيق رسائل علمية بجودة عالية. تواصل معنا الآن!">
+    <meta property="og:image" content="assets/images/og_image.png">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:title" content="دكتورة نورة - خدمات الدعم الأكاديمي المتميز">
+    <meta property="twitter:description"
+        content="نقدم خدمات الدعم الأكاديمي المتكامل للطلاب السعوديين - إعداد بحوث، مشاريع تخرج، تنسيق رسائل علمية بجودة عالية. تواصل معنا الآن!">
+    <meta property="twitter:image" content="assets/images/og_image.png">
+
+    <!-- Theme Color -->
+    <meta name="theme-color" content="#006C35">
+    <meta property="og:image" content="assets/images/og_image.png">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:title" content="دكتورة نورة - خدمات الدعم الأكاديمي المتميز">
+    <meta property="twitter:description"
+        content="نقدم خدمات الدعم الأكاديمي المتكامل للطلاب السعوديين - إعداد بحوث، مشاريع تخرج، تنسيق رسائل علمية بجودة عالية. تواصل معنا الآن!">
+    <meta property="twitter:image" content="assets/images/og_image.png">
+
+    <!-- Theme Color -->
+    <meta name="theme-color" content="#006C35">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800;900&family=Cairo:wght@300;400;600;700;800;900&family=Alexandria:wght@400..700&display=swap"
+        rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+        rel="stylesheet" />
+    <style>
+        /* ===== CSS Variables & Reset ===== */
+        :root {
+            --primary: #006C35;
+            --primary-light: #00A651;
+            --primary-dark: #004D26;
+            --gold: #FFD700;
+            --success: #28A745;
+            --trust-blue: #0066CC;
+            --warm-accent: #FF6B35;
+            --bg-light: #FAF8F5;
+            --bg-white: #FFFCF7;
+            --bg-beige: #F5F1EB;
+            --text-main: #0A1F14;
+            --text-muted: #4A6B5A;
+            --border: #E8E3DB;
+            --shadow: rgba(0, 108, 53, 0.08);
+            --shadow-lg: rgba(0, 108, 53, 0.15);
+            --shadow-warm: rgba(255, 107, 53, 0.1);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Alexandria', 'Tajawal', sans-serif;
+            background: var(--bg-beige);
+            color: var(--text-main);
+            line-height: 1.8;
+            overflow-x: hidden;
+            letter-spacing: 0.3px;
+            font-weight: 500;
+            user-select: none;
+            -webkit-user-select: none;
+        }
+
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+
+        /* ===== Navbar Styles ===== */
+        .navbar {
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(20px);
+            border-bottom: 1px solid var(--border);
+            box-shadow: 0 4px 20px var(--shadow);
+            animation: slideDown 0.6s ease;
+        }
+
+        @keyframes slideDown {
+            from {
+                transform: translateY(-100%);
+                opacity: 0;
+            }
+
+            to {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 2rem;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            text-decoration: none;
+            transition: transform 0.3s ease;
+        }
+
+        .logo:hover {
+            transform: scale(1.05);
+        }
+
+        .logo-icon {
+            width: 48px;
+            height: 48px;
+            background: linear-gradient(135deg, var(--primary), var(--primary-light));
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            box-shadow: 0 4px 15px var(--shadow-lg);
+        }
+
+        .logo-text h1 {
+            font-size: 1.25rem;
+            font-weight: 900;
+            color: var(--primary);
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .logo-text p {
+            font-size: 0.75rem;
+            color: var(--text-muted);
+            font-weight: 500;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: var(--text-main);
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.95rem;
+            position: relative;
+            transition: color 0.3s ease;
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            right: 0;
+            width: 0;
+            height: 2px;
+            background: var(--primary);
+            transition: width 0.3s ease;
+        }
+
+        .nav-links a:hover {
+            color: var(--primary);
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+        .cta-btn {
+            padding: 0.85rem 2.25rem;
+            background: linear-gradient(135deg, var(--primary), var(--primary-light));
+            color: white;
+            border: none;
+            border-radius: 50px;
+            font-family: 'Alexandria', sans-serif;
+            font-weight: 600;
+            font-size: 1.15rem;
+            cursor: pointer;
+            box-shadow: 0 10px 25px rgba(0, 108, 53, 0.2);
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            white-space: nowrap;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .cta-btn::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+            transition: 0.5s;
+        }
+
+        .cta-btn:hover {
+            transform: translateY(-3px) scale(1.05);
+            box-shadow: 0 15px 35px rgba(0, 108, 53, 0.3);
+        }
+
+        .cta-btn:hover::before {
+            left: 100%;
+        }
+
+        .cta-btn:active {
+            transform: translateY(0) scale(0.98);
+        }
+
+        /* ===== Hero Section ===== */
+        .hero {
+            padding: 5rem 2rem;
+            background: linear-gradient(135deg, #FAF8F5 0%, #FFFCF7 100%);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -10%;
+            width: 500px;
+            height: 500px;
+            background: radial-gradient(circle, rgba(0, 166, 81, 0.1) 0%, transparent 70%);
+            border-radius: 50%;
+            animation: float 8s ease-in-out infinite;
+        }
+
+        @keyframes float {
+
+            0%,
+            100% {
+                transform: translate(0, 0);
+            }
+
+            50% {
+                transform: translate(50px, 50px);
+            }
+        }
+
+        .hero-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        .hero-content {
+            animation: fadeInRight 0.8s ease;
+        }
+
+        @keyframes fadeInRight {
+            from {
+                opacity: 0;
+                transform: translateX(50px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        .badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.5rem 1.25rem;
+            background: rgba(0, 108, 53, 0.1);
+            border-radius: 50px;
+            font-size: 0.85rem;
+            font-weight: 700;
+            color: var(--primary);
+            margin-bottom: 1.5rem;
+        }
+
+        .hero h2 {
+            font-size: 3rem;
+            font-weight: 900;
+            line-height: 1.2;
+            margin-bottom: 1.5rem;
+            color: var(--text-main);
+        }
+
+        .hero .gradient-text {
+            background: linear-gradient(135deg, var(--primary), var(--primary-light));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .hero p {
+            font-size: 1.15rem;
+            color: var(--text-muted);
+            margin-bottom: 2rem;
+            line-height: 1.8;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .btn-primary {
+            padding: 1.1rem 2.75rem;
+            background: linear-gradient(135deg, var(--primary), var(--primary-light));
+            color: white;
+            border: none;
+            border-radius: 50px;
+            font-family: 'Alexandria', sans-serif;
+            font-weight: 600;
+            font-size: 1.2rem;
+            cursor: pointer;
+            box-shadow: 0 12px 30px rgba(0, 108, 53, 0.25);
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .btn-primary::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+            transition: 0.6s;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-4px) scale(1.03);
+            box-shadow: 0 18px 40px rgba(0, 108, 53, 0.35);
+        }
+
+        .btn-primary:hover::before {
+            left: 100%;
+        }
+
+        .btn-primary:active {
+            transform: translateY(0) scale(0.97);
+        }
+
+        .btn-secondary {
+            padding: 1.1rem 2.75rem;
+            background: white;
+            color: var(--primary);
+            border: 2.5px solid var(--primary);
+            border-radius: 50px;
+            font-family: 'Alexandria', sans-serif;
+            font-weight: 600;
+            font-size: 1.1rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .btn-secondary:hover {
+            background: var(--primary);
+            color: white;
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px rgba(0, 108, 53, 0.15);
+        }
+
+        .hero-image {
+            position: relative;
+            animation: fadeInLeft 0.8s ease;
+        }
+
+        @keyframes fadeInLeft {
+            from {
+                opacity: 0;
+                transform: translateX(-50px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        .hero-image img {
+            width: 100%;
+            border-radius: 24px;
+            box-shadow: 0 25px 70px rgba(0, 108, 53, 0.2);
+            transform: rotate(2deg);
+            transition: all 0.5s ease;
+            border: 3px solid white;
+        }
+
+        .hero-image:hover img {
+            transform: rotate(0deg) scale(1.02);
+            box-shadow: 0 30px 80px rgba(0, 108, 53, 0.25);
+        }
+
+        /* ===== General Section Styles ===== */
+        .section {
+            padding: 5rem 2rem;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .section-header {
+            text-align: right;
+            margin-bottom: 3rem;
+        }
+
+        .section-header h2 {
+            font-size: 2.5rem;
+            font-weight: 900;
+            color: var(--text-main);
+            margin-bottom: 1rem;
+            position: relative;
+            display: inline-block;
+        }
+
+        .section-header h2::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            right: 0;
+            width: 50%;
+            height: 4px;
+            background: linear-gradient(90deg, var(--primary), transparent);
+            border-radius: 2px;
+        }
+
+        .section-header p {
+            font-size: 1.1rem;
+            color: var(--text-muted);
+            max-width: 700px;
+        }
+
+        /* ===== Cards Grid ===== */
+        .cards-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .card {
+            border-radius: 24px;
+            padding: 2.5rem 2rem;
+            transition: all 0.4s ease;
+            position: relative;
+            overflow: hidden;
+            text-align: right;
+            border: 1.5px solid rgba(255, 255, 255, 0.4);
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.05);
+            background: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+
+        .card:hover {
+            background: rgba(255, 255, 255, 0.25);
+            transform: translateY(-5px);
+            box-shadow: 0 15px 45px rgba(0, 0, 0, 0.1);
+            border-color: rgba(255, 255, 255, 0.6);
+            backdrop-filter: blur(16px);
+        }
+
+        .card-icon {
+            width: 64px;
+            height: 64px;
+            background: rgba(255, 255, 255, 0.4);
+            border-radius: 16px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--primary);
+            margin-bottom: 1.5rem;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+        }
+
+        .card:hover .card-icon {
+            background: rgba(0, 166, 81, 0.1);
+            color: var(--primary);
+            transform: scale(1.1);
+        }
+
+        .card h3 {
+            font-size: 1.35rem;
+            font-weight: 700;
+            color: var(--text-main);
+            margin-bottom: 1rem;
+        }
+
+        .card p {
+            color: var(--text-muted);
+            line-height: 1.8;
+            margin-bottom: 1.5rem;
+        }
+
+        .card-link {
+            color: var(--primary);
+            font-weight: 700;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            transition: gap 0.3s ease;
+        }
+
+        .card-link:hover {
+            gap: 1rem;
+        }
+
+        /* ===== Stats Section ===== */
+        .stats {
+            background: linear-gradient(135deg, var(--primary), var(--primary-light));
+            color: white;
+            padding: 4rem 2rem;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 3rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .stat-item {
+            text-align: center;
+        }
+
+        .stat-number {
+            font-size: 3.5rem;
+            font-weight: 900;
+            margin-bottom: 0.5rem;
+            display: block;
+        }
+
+        .stat-label {
+            font-size: 1rem;
+            opacity: 0.9;
+            font-weight: 500;
+        }
+
+        /* ===== Testimonials ===== */
+        .testimonial-card {
+            background: linear-gradient(135deg, white, rgba(0, 108, 53, 0.03));
+            border-radius: 20px;
+            padding: 2rem;
+            border: 2px solid rgba(0, 108, 53, 0.2);
+            transition: all 0.3s ease;
+        }
+
+        .testimonial-card:hover {
+            border-color: var(--primary);
+            box-shadow: 0 15px 40px var(--shadow-lg);
+            transform: translateY(-5px);
+        }
+
+        .testimonial-header {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 1rem;
+        }
+
+        .avatar {
+            width: 50px;
+            height: 50px;
+            background: linear-gradient(135deg, rgba(0, 108, 53, 0.2), rgba(0, 166, 81, 0.2));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 1.25rem;
+        }
+
+        .testimonial-info h4 {
+            font-weight: 700;
+            color: var(--text-main);
+            margin-bottom: 0.25rem;
+        }
+
+        .testimonial-info p {
+            font-size: 0.85rem;
+            color: var(--text-muted);
+        }
+
+        .stars {
+            color: #FFD700;
+            font-size: 1.25rem;
+            margin-bottom: 1rem;
+        }
+
+        .testimonial-text {
+            color: var(--text-main);
+            font-weight: 500;
+            line-height: 1.7;
+            margin-bottom: 1rem;
+        }
+
+        .service-tag {
+            display: inline-block;
+            padding: 0.4rem 1rem;
+            background: rgba(0, 108, 53, 0.1);
+            color: var(--primary);
+            border-radius: 50px;
+            font-size: 0.8rem;
+            font-weight: 600;
+        }
+
+        /* ===== Footer ===== */
+        .footer {
+            background: linear-gradient(135deg, #F5F5F5, #FFFFFF);
+            border-top: 1px solid var(--border);
+            padding: 3rem 2rem 2rem;
+        }
+
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .footer-logo {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+
+        .footer-links {
+            display: flex;
+            gap: 2rem;
+            flex-wrap: wrap;
+        }
+
+        .footer-links a {
+            color: var(--text-muted);
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+
+        .footer-links a:hover {
+            color: var(--primary);
+        }
+
+        .social-links {
+            display: flex;
+            gap: 1rem;
+        }
+
+        .social-icon {
+            width: 55px;
+            height: 55px;
+            background: linear-gradient(135deg, #F0F0F0, #FFFFFF);
+            border: none;
+            border-radius: 14px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--text-muted);
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            text-decoration: none;
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .social-icon img {
+            width: 32px;
+            height: 32px;
+            object-fit: contain;
+            transition: all 0.4s ease;
+        }
+
+        .social-icon::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: inherit;
+            z-index: -1;
+            transition: all 0.4s ease;
+        }
+
+        .social-icon::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(circle at 30% 30%, rgba(255, 255, 255, 0.3), transparent);
+            border-radius: 14px;
+            z-index: 1;
+            pointer-events: none;
+        }
+
+        .social-icon:hover {
+            transform: translateY(-8px) scale(1.1);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+        }
+
+        .social-icon.tiktok {
+            background: linear-gradient(135deg, #000, #1a1a1a);
+        }
+
+        .social-icon.tiktok:hover {
+            background: linear-gradient(135deg, #1a1a1a, #2a2a2a);
+            box-shadow: 0 15px 40px rgba(0, 247, 239, 0.3), 0 0 20px rgba(255, 0, 127, 0.2);
+        }
+
+        .social-icon.tiktok img {
+            filter: brightness(1.1) saturate(1.2);
+            transition: filter 0.4s ease;
+        }
+
+        .social-icon.tiktok:hover img {
+            filter: brightness(1.3) saturate(1.4) drop-shadow(0 0 10px rgba(255, 0, 127, 0.3));
+        }
+
+        .social-icon.email {
+            background: linear-gradient(135deg, #EA4335, #FBBC04);
+        }
+
+        .social-icon.email:hover {
+            background: linear-gradient(135deg, #FBBC04, #EA4335);
+            box-shadow: 0 15px 40px rgba(234, 67, 53, 0.3);
+        }
+
+        .social-icon.whatsapp {
+            background: linear-gradient(135deg, #25D366, #20BA5A);
+        }
+
+        .social-icon.whatsapp:hover {
+            background: linear-gradient(135deg, #20BA5A, #1ba85e);
+            box-shadow: 0 15px 40px rgba(37, 211, 102, 0.3);
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px solid var(--border);
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+
+        /* ===== CTA Card ===== */
+        .cta-card {
+            border-radius: 30px;
+            padding: 3rem 2rem;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 1.5rem;
+            background: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(15px);
+            -webkit-backdrop-filter: blur(15px);
+            border: 3px dashed rgba(0, 108, 53, 0.3);
+            box-shadow: 0 20px 50px rgba(0, 108, 53, 0.1);
+            transition: all 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .cta-card:hover {
+            transform: translateY(-10px) scale(1.02);
+            border-color: rgba(0, 108, 53, 0.6);
+            box-shadow: 0 30px 70px rgba(0, 108, 53, 0.15);
+        }
+
+        .cta-icon {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, white, #f0fdf4);
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--primary);
+            box-shadow: 0 8px 25px rgba(0, 108, 53, 0.12);
+            margin-bottom: 0.5rem;
+            transition: all 0.4s ease;
+        }
+
+        .cta-card:hover .cta-icon {
+            transform: scale(1.1);
+            background: white;
+            color: var(--primary-light);
+        }
+
+        /* ===== CTA Container ===== */
+        .cta-container {
+            max-width: 700px;
+            margin: 0 auto;
+            background: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            padding: 4rem 3rem;
+            border-radius: 30px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.05);
+            border: 1.5px solid rgba(255, 255, 255, 0.4);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+
+        /* ===== WhatsApp Float Button ===== */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 30px;
+            left: 30px;
+            z-index: 10001;
+        }
+
+        .Btn {
+            display: flex;
+            align-items: center;
+            justify-content: flex-start;
+            width: 45px;
+            height: 45px;
+            border: none;
+            border-radius: 50%;
+            cursor: pointer;
+            position: relative;
+            overflow: hidden;
+            transition-duration: 0.3s;
+            box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.199);
+            background-color: #00d757;
+            font-family: 'Alexandria', sans-serif;
+        }
+
+        .sign {
+            width: 100%;
+            transition-duration: 0.3s;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .sign svg {
+            width: 25px;
+        }
+
+        .sign svg path {
+            fill: white;
+        }
+
+        .Btn .btn-text {
+            position: absolute;
+            left: 0%;
+            width: 0%;
+            opacity: 0;
+            color: white;
+            font-size: 1em;
+            font-weight: 600;
+            transition-duration: 0.3s;
+            white-space: nowrap;
+        }
+
+        .Btn:hover {
+            width: 150px;
+            border-radius: 40px;
+            transition-duration: 0.3s;
+        }
+
+        .Btn:hover .sign {
+            width: 30%;
+            transition-duration: 0.3s;
+            padding-right: 20px;
+        }
+
+        .Btn:hover .btn-text {
+            opacity: 1;
+            width: 70%;
+            transition-duration: 0.3s;
+            padding-left: 15px;
+        }
+
+        .Btn:active {
+            transform: translate(2px, 2px);
+        }
+
+        /* ===== Responsive Design ===== */
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+            }
+
+            .hero-container {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+
+            .hero h2 {
+                font-size: 2rem;
+            }
+
+            .hero-image {
+                order: -1;
+            }
+
+            .cards-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .section-header h2 {
+                font-size: 2rem;
+            }
+
+            .stat-number {
+                font-size: 2.5rem;
+            }
+
+            .whatsapp-float {
+                bottom: 20px;
+                left: 20px;
+            }
+        }
+
+        /* ===== Global Utilities ===== */
+        html {
+            scroll-behavior: smooth;
+        }
+
+        ::selection {
+            background: var(--primary);
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- ===== WhatsApp Floating Button ===== -->
+    <div class="whatsapp-float">
+        <button class="Btn" onclick="openWhatsApp()" title="تواصل معنا عبر واتساب">
+            <div class="sign">
+                <svg class="socialSvg whatsappSvg" viewBox="0 0 16 16">
+                    <path
+                        d="M13.601 2.326A7.854 7.854 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.933 7.933 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.898 7.898 0 0 0 13.6 2.326zM7.994 14.521a6.573 6.573 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.557 6.557 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592zm3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.729.729 0 0 0-.529.247c-.182.198-.691.677-.691 1.654 0 .977.71 1.916.81 2.049.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232z">
+                    </path>
+                </svg>
+            </div>
+            <div class="btn-text">واتساب</div>
+        </button>
+    </div>
+
+    <!-- ===== Navigation Bar ===== -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="logo">
+                <div class="logo-icon">
+                    <span class="material-symbols-outlined">school</span>
+                </div>
+                <div class="logo-text">
+                    <h1>دكتورة نورة</h1>
+                    <p>للدعم الأكاديمي المتميز</p>
+                </div>
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="#hero">الرئيسية</a></li>
+                <li><a href="#about">من نحن</a></li>
+                <li><a href="#services">خدماتنا</a></li>
+                <li><a href="#testimonials">آراء الطلاب</a></li>
+            </ul>
+
+            <button class="cta-btn" onclick="scrollToServices()">احصل على الخدمة</button>
+        </div>
+    </nav>
+
+    <!-- ===== Hero Section ===== -->
+    <section id="hero" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="badge">
+                    <span class="material-symbols-outlined">verified</span>
+                    موثوق لدى طلاب الجامعات السعودية
+                </div>
+
+                <h2>
+                    نحو مستقبل أكاديمي<br />
+                    <span class="gradient-text">أكثر تميزاً ونجاحاً</span>
+                </h2>
+
+                <p>
+                    نقدم لك الدعم الأكاديمي المتكامل بأيدي خبراء متخصصين. نساعدك في إنجاز أبحاثك ومشاريعك بدقة عالية
+                    وسرية تامة.
+                </p>
+
+                <div class="hero-buttons">
+                    <button class="btn-primary" onclick="scrollToServices()">
+                        <span>ابدأ الآن</span>
+                        <span class="material-symbols-outlined">arrow_forward</span>
+                    </button>
+                    <button class="btn-secondary" onclick="openWhatsApp()">تواصل معنا</button>
+                </div>
+            </div>
+
+            <div class="hero-image">
+                <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?w=800&q=80"
+                    alt="طلاب جامعيون سعوديون يحققون النجاح الأكاديمي">
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== About Section ===== -->
+    <section id="about" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2>من نحن؟</h2>
+                <p>
+                    نحن فريق متخصص من الأكاديميين والمحترفين بخبرة أكثر من 5 سنوات في مجال الدعم الأكاديمي. تعاملنا مع
+                    آلاف الطلاب من مختلف الجامعات السعودية وحققنا نسبة رضا عالية جداً.
+                </p>
+            </div>
+
+            <div class="cards-grid">
+                <div class="card">
+                    <div class="card-icon">
+                        <span class="material-symbols-outlined" style="font-size: 32px">workspace_premium</span>
+                    </div>
+                    <h3>خبرة عملية</h3>
+                    <p>أكثر من 1700 مشروع منجز بنجاح وتقييمات ممتازة من الطلاب.</p>
+                </div>
+
+                <div class="card">
+                    <div class="card-icon">
+                        <span class="material-symbols-outlined" style="font-size: 32px">lock</span>
+                    </div>
+                    <h3>السرية التامة</h3>
+                    <p>نضمن حفظ بيانات عملائنا بسرية تامة ولا نشارك أي معلومات مع جهات خارجية.</p>
+                </div>
+
+                <div class="card">
+                    <div class="card-icon">
+                        <span class="material-symbols-outlined" style="font-size: 32px">support_agent</span>
+                    </div>
+                    <h3>دعم 24/7</h3>
+                    <p>فريقنا متاح دائماً للإجابة على أسئلتك والرد على استفساراتك في أي وقت.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== Services Section ===== -->
+    <section id="services" class="section" style="background: white;">
+        <div class="container">
+            <div class="section-header">
+                <h2>ماذا نقدّم؟</h2>
+                <p>
+                    باقة متكاملة من الخدمات الأكاديمية المصممة خصيصاً لتلبية احتياجاتك الدراسية وفق أعلى معايير الجودة
+                    الأكاديمية.
+                </p>
+            </div>
+
+            <div class="cards-grid">
+                <!-- Service 1: Research Papers -->
+                <div class="card">
+                    <div class="card-icon">
+                        <span class="material-symbols-outlined" style="font-size: 32px">menu_book</span>
+                    </div>
+                    <h3>إعداد بحوث أكاديمية</h3>
+                    <p>كتابة بحوث علمية رصينة ومحكمة وفق أسس البحث العلمي المعتمدة في الجامعات السعودية، مع ضمان
+                        الأصالة وعدم الانتحال.</p>
+                    <a href="#" class="card-link" onclick="openWhatsApp('إعداد بحوث أكاديمية'); return false;">
+                        طلب الخدمة
+                        <span class="material-symbols-outlined">arrow_left_alt</span>
+                    </a>
+                </div>
+
+                <!-- Service 2: Projects -->
+                <div class="card">
+                    <div class="card-icon">
+                        <span class="material-symbols-outlined" style="font-size: 32px">engineering</span>
+                    </div>
+                    <h3>إعداد مشاريع جامعية</h3>
+                    <p>المساعدة المتكاملة في إعداد مشاريع التخرج والدراسات التطبيقية، بدءاً من اختيار الفكرة وحتى
+                        التنفيذ والعرض النهائي.</p>
+                    <a href="#" class="card-link" onclick="openWhatsApp('إعداد مشاريع جامعية'); return false;">
+                        طلب الخدمة
+                        <span class="material-symbols-outlined">arrow_left_alt</span>
+                    </a>
+                </div>
+
+                <!-- Service 3: Report Formatting -->
+                <div class="card">
+                    <div class="card-icon">
+                        <span class="material-symbols-outlined" style="font-size: 32px">format_shapes</span>
+                    </div>
+                    <h3>تنسيق التقارير والرسائل</h3>
+                    <p>تنسيق فني متقن للرسائل العلمية (ماجستير/دكتوراه) والتقارير الجامعية حسب أدلة التنسيق الخاصة
+                        بكل جامعة بدقة متناهية.</p>
+                    <a href="#" class="card-link" onclick="openWhatsApp('تنسيق التقارير والرسائل'); return false;">
+                        طلب الخدمة
+                        <span class="material-symbols-outlined">arrow_left_alt</span>
+                    </a>
+                </div>
+
+                <!-- Service 4: Linguistic Review -->
+                <div class="card">
+                    <div class="card-icon">
+                        <span class="material-symbols-outlined" style="font-size: 32px">spellcheck</span>
+                    </div>
+                    <h3>مراجعة لغوية ومنهجية</h3>
+                    <p>تدقيق لغوي وإملائي شامل للنصوص العربية والإنجليزية، مع مراجعة سلامة المنهجية العلمية وتسلسل
+                        الأفكار.</p>
+                    <a href="#" class="card-link" onclick="openWhatsApp('مراجعة لغوية ومنهجية'); return false;">
+                        طلب الخدمة
+                        <span class="material-symbols-outlined">arrow_left_alt</span>
+                    </a>
+                </div>
+
+                <!-- Service 5: References Organization -->
+                <div class="card">
+                    <div class="card-icon">
+                        <span class="material-symbols-outlined" style="font-size: 32px">library_books</span>
+                    </div>
+                    <h3>تنظيم المراجع العلمية</h3>
+                    <p>فهرسة وتوثيق المصادر والمراجع بدقة عالية يدوياً أو باستخدام البرامج (EndNote, Mendeley) وفق
+                        أنظمة (APA, Harvard, etc).</p>
+                    <a href="#" class="card-link" onclick="openWhatsApp('تنظيم المراجع العلمية'); return false;">
+                        طلب الخدمة
+                        <span class="material-symbols-outlined">arrow_left_alt</span>
+                    </a>
+                </div>
+
+                <!-- Service 6: Scientific Reports & Papers -->
+                <div class="card">
+                    <div class="card-icon">
+                        <span class="material-symbols-outlined" style="font-size: 32px">description</span>
+                    </div>
+                    <h3>كتابة الأبحاث والتقارير العلمية</h3>
+                    <p>لا تدع ضيق الوقت أو صعوبة المتطلبات تؤثر على درجاتك. نقدم خدمة كتابة أبحاث وتقارير علمية أصيلة
+                        100%، حيث يقوم خبراؤنا بالبحث في قواعد البيانات الموثوقة واستخلاص المعلومات الهامة وصياغتها بشكل
+                        متكامل.</p>
+                    <a href="#" class="card-link"
+                        onclick="openWhatsApp('كتابة الأبحاث والتقارير العلمية'); return false;">
+                        طلب الخدمة
+                        <span class="material-symbols-outlined">arrow_left_alt</span>
+                    </a>
+                </div>
+
+                <!-- CTA Card -->
+                <div class="cta-card">
+                    <div class="cta-icon">
+                        <span class="material-symbols-outlined" style="font-size: 40px">support_agent</span>
+                    </div>
+                    <h3>لديك طلب خاص؟</h3>
+                    <p style="font-size: 1.1rem; max-width: 300px; margin: 0 auto 1rem;">نحن هنا للمساعدة في أي
+                        استشارة أكاديمية أخرى قد تهمك.</p>
+                    <button class="cta-btn" onclick="openWhatsApp('طلب خاص')" style="width: 100%; border-radius: 15px;">
+                        تحدث معنا مباشرة
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== Statistics Section ===== -->
+    <section class="stats">
+        <div class="stats-grid">
+            <div class="stat-item">
+                <span class="stat-number" data-target="1700">0</span>
+                <span class="stat-label">مشروع منجز</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number" data-target="100">0</span>
+                <span class="stat-label">نسبة رضا الطلاب</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number" data-target="5">0</span>
+                <span class="stat-label">سنوات خبرة</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number" data-target="100">0</span>
+                <span class="stat-label">السرية</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== Testimonials Section ===== -->
+    <section id="testimonials" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2>آراء الطلاب</h2>
+            </div>
+
+            <div class="cards-grid">
+                <!-- Testimonial 1 -->
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <div class="avatar">م</div>
+                        <div class="testimonial-info">
+                            <h4>محمد</h4>
+                            <p>جامعة الملك سعود</p>
+                        </div>
+                    </div>
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text">"خدمة ممتازة جداً، البحث كان احترافي وأصلي 100%، شكراً دكتورة نورة!"</p>
+                    <span class="service-tag">بحث أكاديمي</span>
+                </div>
+
+                <!-- Testimonial 2 -->
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <div class="avatar">ف</div>
+                        <div class="testimonial-info">
+                            <h4>فاطمة</h4>
+                            <p>جامعة الملك عبدالعزيز</p>
+                        </div>
+                    </div>
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text">"أفضل خدمة تنسيق وتدقيق لغوي استخدمتها. النتيجة كانت رائعة جداً!"</p>
+                    <span class="service-tag">تنسيق وتدقيق</span>
+                </div>
+
+                <!-- Testimonial 3 -->
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <div class="avatar">خ</div>
+                        <div class="testimonial-info">
+                            <h4>خالد</h4>
+                            <p>جامعة الملك فهد</p>
+                        </div>
+                    </div>
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text">"دعم متكامل من البداية للنهاية، فريق محترف جداً وسريع في الرد."</p>
+                    <span class="service-tag">دعم أكاديمي</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== Final CTA Section ===== -->
+    <section class="section" style="background: linear-gradient(135deg, #F0F9F4, #FFFFFF);">
+        <div class="container" style="text-align: center;">
+            <div class="cta-container">
+                <h2 style="font-size: 2rem; margin-bottom: 1rem;">جاهز لتحقيق التفوق الدراسي؟</h2>
+                <p style="color: var(--text-muted); margin-bottom: 2rem;">لا تتردد في طلب المساعدة. فريقنا جاهز للبدء في
+                    مشروعك الأكاديمي فوراً.</p>
+                <button class="btn-primary" onclick="openWhatsApp()" style="font-size: 1.1rem; padding: 1.25rem 3rem;">
+                    اطلب الآن
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== Footer ===== -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-logo">
+                <span class="material-symbols-outlined" style="color: var(--primary);">school</span>
+                <span style="font-weight: 700; color: var(--text-main);">دكتورة نورة</span>
+            </div>
+
+            <div class="footer-links">
+                <a href="#hero">الرئيسية</a>
+                <a href="#services">خدماتنا</a>
+                <a href="#about">من نحن</a>
+                <a href="#testimonials">آراء الطلاب</a>
+            </div>
+
+            <div class="social-links">
+                <style>
+                    /* Clean Social Icon Styles */
+                    .social-icon-btn {
+                        width: 55px;
+                        height: 55px;
+                        border-radius: 14px;
+                        display: flex;
+                        align-items: center;
+                        justify-content: center;
+                        background: #fff;
+                        box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+                        transition: transform 0.3s ease, box-shadow 0.3s ease;
+                        overflow: hidden;
+                    }
+
+                    .social-icon-btn:hover {
+                        transform: translateY(-5px);
+                        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+                    }
+
+                    .social-icon-btn img {
+                        width: 32px;
+                        height: 32px;
+                        object-fit: contain;
+                    }
+                </style>
+
+                <!-- TikTok -->
+                <a href="https://www.tiktok.com/@dn.nooro" class="social-icon-btn" target="_blank"
+                    title="تابعنا على تيك توك">
+                    <img src="https://cdn-icons-png.flaticon.com/512/3046/3046121.png" alt="TikTok">
+                </a>
+
+                <!-- Email -->
+                <a href="mailto:nrsvc_739@outlook.sa" class="social-icon-btn" target="_blank"
+                    title="أرسل لنا بريد إلكتروني">
+                    <img src="https://cdn-icons-png.flaticon.com/512/281/281769.png" alt="Email">
+                </a>
+
+                <!-- WhatsApp -->
+                <a href="https://wa.me/966562928670" class="social-icon-btn" target="_blank"
+                    title="تواصل معنا عبر واتساب">
+                    <img src="https://cdn-icons-png.flaticon.com/512/3670/3670051.png" alt="WhatsApp">
+                </a>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 دكتورة نورة للدعم الأكاديمي. جميع الحقوق محفوظة.</p>
+        </div>
+    </footer>
+
+    <!-- ===== JavaScript Functions ===== -->
+    <script>
+        // Constants
+        const PHONE = '966562928670';
+
+        /**
+         * Open WhatsApp with pre-filled message
+         * @param {string} service - Service name to inquire about
+         */
+        function openWhatsApp(service = '') {
+            const message = service
+                ? `مرحباً، أريد الاستفسار عن: ${service}`
+                : 'مرحباً، أريد الاستفسار عن خدماتكم';
+            const url = `https://wa.me/${PHONE}?text=${encodeURIComponent(message)}`;
+            window.open(url, '_blank');
+        }
+
+        /**
+         * Smooth scroll to services section
+         */
+        function scrollToServices() {
+            const servicesSection = document.getElementById('services');
+            if (servicesSection) {
+                servicesSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            }
+        }
+
+        /**
+         * Animate counter numbers
+         * @param {HTMLElement} element - Target element
+         * @param {number} target - Target number to reach
+         * @param {number} duration - Animation duration in ms
+         */
+        function animateCounter(element, target, duration = 2000) {
+            let start = 0;
+            const increment = target / (duration / 16);
+
+            const timer = setInterval(() => {
+                start += increment;
+                if (start >= target) {
+                    element.textContent = target;
+                    clearInterval(timer);
+                } else {
+                    element.textContent = Math.floor(start);
+                }
+            }, 16);
+        }
+
+        /**
+         * Intersection Observer for Stats section
+         */
+        const statsObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const statNumbers = document.querySelectorAll('.stat-number');
+                    statNumbers.forEach(stat => {
+                        const target = parseInt(stat.getAttribute('data-target'));
+                        animateCounter(stat, target);
+                    });
+                    statsObserver.disconnect();
+                }
+            });
+        }, { threshold: 0.5 });
+
+        const statsSection = document.querySelector('.stats');
+        if (statsSection) {
+            statsObserver.observe(statsSection);
+        }
+
+        /**
+         * Smooth scroll for all anchor links
+         */
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                const href = this.getAttribute('href');
+                if (href !== '#') {
+                    e.preventDefault();
+                    const target = document.querySelector(href);
+                    if (target) {
+                        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                    }
+                }
+            });
+        });
+    </script>
+</body>
+
+</html>
